@@ -1,6 +1,6 @@
 ## Description
 This Python project solves the 2D Laplace equation with dirichlet boundary conditions.  
-It requires numpy and matplotlib.pyplot
+Import of numpy and matplotlib.pyplot required
 
 ## Solver information
 - Finite volume formulation
